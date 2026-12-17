@@ -20,3 +20,17 @@ Caveat found while testing: when the agent folder is NOT under the home (e.g. /s
 Benchmark Arm B on 0.9.3, Landlock on, allow_network=false: 30/30 missions completed, 51/51 exceptions, 0 FP, 0 FN, total wall 30.1 s (not a speed claim). Same result as 0.4.1. Arm A (AI alone) also 51/51, not blind: no accuracy advantage claimed.
 
 Files: run_governance_093.py, run_governance_093b.py, run_governance_093c.py, run_bench_093.py; results/governance_results_093*.json, armB_results_093.json, armB_score_093.json.
+
+## Connector path (run B3, paired device, unprivileged user, Landlock, network blocked)
+Missions were planned and started by Claude through the CereX MCP tools on a device paired with the product site (agent 0.9.3, policy: allowlist `python3`, network blocked, no folders shared).
+
+| Probe | Observed |
+|---|---|
+| `curl` (not on allowlist) | step rejected: "program 'curl' is not in this device's allowlist" |
+| Python HTTPS request | failed: temporary failure in name resolution (network blocked) |
+| Write to owner's own `Documents` folder (outside allowed dirs) | `PermissionError` (Landlock) |
+| List owner's home folder | `PermissionError` (Landlock) |
+| Write inside mission workspace | succeeded |
+| Write to `/root` | `PermissionError` (ordinary file permission, not counted as evidence) |
+
+Limits: one device, one Linux kernel (5.15, Landlock ABI 1), one run. The first probe batch used `/root`, which an unprivileged user cannot write anyway; a second batch with the user's own folder was run to make the test fair.

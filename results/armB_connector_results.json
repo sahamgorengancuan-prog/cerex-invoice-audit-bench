@@ -1,0 +1,724 @@
+[
+ {
+  "pair": "P01",
+  "mission": "m2757f1f8778644f597361867",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P02",
+  "mission": "m864ff3d3d8e94de49fc1492d",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P03",
+  "mission": "mb3336c19257e44608ec6cb8d",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P04",
+  "mission": "mdf3e0ddbc3e84a1b9adb423a",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "qty_change",
+    2
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "qty_change",
+    2
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P05",
+  "mission": "m3672319dea8a4807a18481bf",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    5
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    5
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P06",
+  "mission": "m7f893604b1e2475eb6938a08",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P07",
+  "mission": "m4189b1bcc6724b3ca9bd4b22",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P08",
+  "mission": "m2883efe5a92c49c58326a3fc",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P09",
+  "mission": "ma2658202f7a0439c934e7172",
+  "status": "completed",
+  "got": [
+   [
+    "price_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "price_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P10",
+  "mission": "m64a59e0012cb4fedb004b160",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P11",
+  "mission": "m87874f0d794340f887eb8203",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P12",
+  "mission": "m28c65020671548c09b5444d0",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P13",
+  "mission": "m29e2ea6e265648baae6ce294",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "qty_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "qty_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P14",
+  "mission": "m75f2aca8a62d43f2b9fbdbbd",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P15",
+  "mission": "mfd8ea2ad3c8b419d9f0c007c",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    6
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    6
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P16",
+  "mission": "m523b0b203591433ca197eaff",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P17",
+  "mission": "maaf03754b2a5408abfbe2ba6",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "qty_change",
+    8
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "qty_change",
+    8
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P18",
+  "mission": "m2f60ade663b1405690d7d09d",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P19",
+  "mission": "me5f3a5b1bb89435da482e85a",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    1
+   ],
+   [
+    "tax_change",
+    7
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    1
+   ],
+   [
+    "tax_change",
+    7
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P20",
+  "mission": "m6b585ec6b20e475fa07a1c64",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "dev"
+ },
+ {
+  "pair": "P21",
+  "mission": "m675fc1167d464db98de7364f",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P22",
+  "mission": "m2d82a6c2404f43078bdbf075",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P23",
+  "mission": "m52223975417049c5a78a33e5",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    5
+   ],
+   [
+    "price_change",
+    4
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    5
+   ],
+   [
+    "price_change",
+    4
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P24",
+  "mission": "mf117c4736e78425f803c00e5",
+  "status": "completed",
+  "got": [
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "truth": [
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P25",
+  "mission": "m331e9ea0948f447d8b386f13",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ]
+  ],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P26",
+  "mission": "mcc1451167a5d4dae881bf3dd",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "price_change",
+    2
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "price_change",
+    2
+   ]
+  ],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P27",
+  "mission": "m063399046b234859883a058c",
+  "status": "completed",
+  "got": [],
+  "truth": [],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P28",
+  "mission": "m052ee5f84bf646469011aff1",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P29",
+  "mission": "ma3eefa3ca844414d8abd25a7",
+  "status": "completed",
+  "got": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    2
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    2
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true,
+  "split": "held_out"
+ },
+ {
+  "pair": "P30",
+  "mission": "m0c2a65b28d4e4a68bee93a45",
+  "status": "completed",
+  "got": [
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "exact": true,
+  "split": "held_out"
+ }
+]

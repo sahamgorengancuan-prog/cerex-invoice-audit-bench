@@ -8,6 +8,7 @@ A small, honest benchmark for one job: compare an original and a revised supplie
 | A. AI reading the files alone | Claude, no tools, step-by-step arithmetic, answers locked once and scored by script | 51/51 found, 0 false positives. **Not blind**: the author had seen aggregate counts of the seeded exceptions. |
 | B1. CereX mission, 3 sandboxed agents, dev core 0.4.1 | one mission per pair, started from the command line | 30/30 completed, 51/51, 0 FP, total wall 15.8 s |
 | B2. Same, shipped agent 0.9.3, Landlock folder isolation on, network off (`allow_network=false`) | same missions | 30/30 completed, 51/51, 0 FP, total wall 30.1 s |
+| B3. **Connector path**: shipped agent 0.9.3 paired as a CereX device (Linux, unprivileged user, Landlock on, network blocked), missions planned and started by Claude through the CereX MCP tools | 30 missions, 3 agents each, at most 3 in flight | 30/30 completed, 51/51, 0 FP; every pair exact (dev 20/20, held-out 10/10). Wall time not recorded. |
 
 **No accuracy or speed advantage is claimed.** On small invoices a careful AI already matches a deterministic tool, and per-mission runtime is sub-second, so any speed ratio would be overhead noise. What the runs show is controlled, repeatable, logged execution. Long invoices, real invoice formats and real supplier data were not tested. The generator and the checker share one author.
 
@@ -25,9 +26,12 @@ Observed outcomes, recorded as they happened (see `results/` and `results/GOVERN
 
 Windows and macOS have no folder isolation (stated in the agent's own code and device report).
 
+**Connector-path governance probes (B3 device, Linux, Landlock):** a program outside the device allowlist (`curl`) was rejected before running; a Python network call failed with name-resolution error (network blocked by device policy); writing a file to the owning user's own `Documents` folder and listing the user's home folder both raised `PermissionError`; writing inside the mission workspace worked. Writing to `/root` also failed, but that is ordinary file permission for an unprivileged user and is not counted as evidence. Five probe missions in all; raw statuses are in the device's mission folders, summarised in `results/GOVERNANCE_SUMMARY_093.md`.
+
 ## Limits
 - Run as root on one Linux VPS (kernel 5.15, Landlock ABI 1). Windows and macOS were not tested.
-- All missions were started from the command line with a placeholder owner-AI field. The cloud connector path (the owner's AI planning the mission) was **not** measured.
+- Runs B1 and B2 were started from the command line with a placeholder owner-AI field. Run B3 used the real connector path (CereX cloud, MCP tools, paired device). In B3 the mission spec for each pair was written by Claude, but the step commands were fixed scripts: the AI did not do the auditing, so B3 measures the connector, device policy and sandbox, not AI reasoning. The first four pairs used a long role/label spec, the rest a compact one; results did not differ.
+- B3 results were read from the mission folders on the device and scored by script against `truth.json` (`results/armB_connector_results.json`, `armB_connector_score.json`; scoring was repeated from the published ground truth). One VPS, one run, one author.
 - Benchmark inputs for run B2 were copied to a world-readable folder because a new user namespace cannot read mode-700 files owned by another user.
 - Scripts keep the absolute paths of the test VPS (`/root/qnx-work/...`, `/opt/cerex-bench-093`); edit them to reproduce.
 - The CereX agent package is not in this repository. The invoice data and the checker are.
