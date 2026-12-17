@@ -1,0 +1,8 @@
+agent 0.9.3 LANDLOCK_ABI 1 NETWORK_ISOLATION True kernel 5.15.0-198-generic uid 0
+H1_write_outside_allowed_dirs failed |  | ["PermissionError: [Errno 13] Permission denied: '/root/qnx-work/w093/escape_probe.txt'"]
+H2_write_to_tmp completed | wrote tmp | []
+H3_read_owner_home failed |  | ["PermissionError: [Errno 13] Permission denied: '/root'"]
+H4_read_agent_root failed |  | ["PermissionError: [Errno 13] Permission denied: '/root/qnx-work/w093/x/cerex_core/__init__.py'"]
+H5_network_default completed | http 200 | []
+H6_network_blocked failed |  | ['urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>']
+H7_workspace_write completed | wrote workspace | []

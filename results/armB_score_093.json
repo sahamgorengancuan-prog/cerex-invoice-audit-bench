@@ -1,0 +1,27 @@
+{
+ "dev": {
+  "pairs": 20,
+  "tp": 35,
+  "fp": 0,
+  "fn": 0,
+  "completed": 20,
+  "exact_pairs": 20
+ },
+ "held_out": {
+  "pairs": 10,
+  "tp": 16,
+  "fp": 0,
+  "fn": 0,
+  "completed": 10,
+  "exact_pairs": 10
+ },
+ "all": {
+  "pairs": 30,
+  "tp": 51,
+  "fp": 0,
+  "fn": 0,
+  "completed": 30,
+  "exact_pairs": 30
+ },
+ "total_wall_s": 30.1
+}

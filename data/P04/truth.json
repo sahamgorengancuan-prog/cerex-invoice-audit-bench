@@ -1,0 +1,26 @@
+{
+ "pair": "P04",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "duplicate_line",
+   "line_no": 9
+  },
+  {
+   "type": "qty_change",
+   "line_no": 2
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "duplicate_line",
+   "line_no": 9,
+   "approved": false
+  },
+  {
+   "type": "qty_change",
+   "line_no": 2,
+   "approved": false
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,STAPLE-S,Staple box,26,12000,11
+2,TONER-12,Toner cartridge,23,780000,0
+3,LABEL-80,Label roll,3,49000,11
+4,PEN-GEL,Gel pen box,24,38000,0
+5,CABLE-C3,USB-C cable 3m,14,119000,11

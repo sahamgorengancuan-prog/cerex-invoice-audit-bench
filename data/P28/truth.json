@@ -1,0 +1,31 @@
+{
+ "pair": "P28",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "line_removed",
+   "line_no": 4
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "line_removed",
+   "line_no": 4,
+   "approved": false
+  },
+  {
+   "type": "tax_change",
+   "line_no": 3,
+   "approved": true
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0,
+   "approved": false
+  }
+ ]
+}

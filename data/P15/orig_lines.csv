@@ -1,0 +1,6 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,PAPER-A4,A4 paper ream,33,52000,11
+2,STAPLE-S,Staple box,39,12000,11
+3,FOLDER-L,Document folder pack,11,27000,0
+4,PEN-GEL,Gel pen box,13,38000,0
+5,NOTE-P,Sticky notes pack,17,21000,11

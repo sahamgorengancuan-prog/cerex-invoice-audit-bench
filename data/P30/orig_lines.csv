@@ -1,0 +1,9 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,INK-BK,Black ink bottle,28,95000,11
+2,LABEL-80,Label roll,18,64000,11
+3,PEN-GEL,Gel pen box,24,38000,0
+4,STAPLE-S,Staple box,18,12000,0
+5,FOLDER-L,Document folder pack,40,27000,11
+6,CABLE-C3,USB-C cable 3m,12,119000,0
+7,NOTE-P,Sticky notes pack,5,21000,11
+8,TONER-12,Toner cartridge,18,780000,11

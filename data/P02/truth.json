@@ -1,0 +1,31 @@
+{
+ "pair": "P02",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "line_removed",
+   "line_no": 2
+  },
+  {
+   "type": "price_change",
+   "line_no": 5
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "tax_change",
+   "line_no": 3,
+   "approved": true
+  },
+  {
+   "type": "line_removed",
+   "line_no": 2,
+   "approved": false
+  },
+  {
+   "type": "price_change",
+   "line_no": 5,
+   "approved": false
+  }
+ ]
+}

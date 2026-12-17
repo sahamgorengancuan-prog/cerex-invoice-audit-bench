@@ -1,0 +1,754 @@
+[
+ {
+  "pair": "P01",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.49,
+  "got": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P02",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.31,
+  "got": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P03",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.42,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P04",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.4,
+  "got": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "qty_change",
+    2
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "qty_change",
+    2
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P05",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.62,
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    5
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    5
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P06",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.57,
+  "got": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    9
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P07",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.41,
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "tax_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P08",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.37,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P09",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.33,
+  "got": [
+   [
+    "price_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "price_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P10",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.41,
+  "got": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    6
+   ],
+   [
+    "line_removed",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P11",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.35,
+  "got": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P12",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.42,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P13",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.35,
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "qty_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ],
+   [
+    "qty_change",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P14",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.37,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P15",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.41,
+  "got": [
+   [
+    "duplicate_line",
+    6
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    6
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P16",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.52,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P17",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.42,
+  "got": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "qty_change",
+    8
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    2
+   ],
+   [
+    "qty_change",
+    8
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P18",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.48,
+  "got": [
+   [
+    "duplicate_line",
+    8
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    8
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P19",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.6,
+  "got": [
+   [
+    "line_removed",
+    1
+   ],
+   [
+    "tax_change",
+    7
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    1
+   ],
+   [
+    "tax_change",
+    7
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P20",
+  "split": "dev",
+  "status": "completed",
+  "error": null,
+  "wall_s": 1.77,
+  "got": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P21",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 1.22,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P22",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.51,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P23",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.39,
+  "got": [
+   [
+    "line_removed",
+    5
+   ],
+   [
+    "price_change",
+    4
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    5
+   ],
+   [
+    "price_change",
+    4
+   ],
+   [
+    "tax_change",
+    1
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P24",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.52,
+  "got": [
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "truth": [
+   [
+    "price_change",
+    5
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P25",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.53,
+  "got": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    6
+   ],
+   [
+    "qty_change",
+    3
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P26",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.46,
+  "got": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "price_change",
+    2
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "price_change",
+    2
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P27",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.46,
+  "got": [],
+  "truth": [],
+  "exact": true
+ },
+ {
+  "pair": "P28",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.56,
+  "got": [
+   [
+    "line_removed",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    4
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P29",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.7,
+  "got": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    2
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "truth": [
+   [
+    "duplicate_line",
+    7
+   ],
+   [
+    "qty_change",
+    3
+   ],
+   [
+    "tax_change",
+    2
+   ],
+   [
+    "total_mismatch",
+    0
+   ]
+  ],
+  "exact": true
+ },
+ {
+  "pair": "P30",
+  "split": "held_out",
+  "status": "completed",
+  "error": null,
+  "wall_s": 0.46,
+  "got": [
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "truth": [
+   [
+    "line_removed",
+    3
+   ]
+  ],
+  "exact": true
+ }
+]

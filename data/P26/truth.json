@@ -1,0 +1,31 @@
+{
+ "pair": "P26",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "price_change",
+   "line_no": 2
+  },
+  {
+   "type": "duplicate_line",
+   "line_no": 7
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "price_change",
+   "line_no": 2,
+   "approved": false
+  },
+  {
+   "type": "qty_change",
+   "line_no": 5,
+   "approved": true
+  },
+  {
+   "type": "duplicate_line",
+   "line_no": 7,
+   "approved": false
+  }
+ ]
+}

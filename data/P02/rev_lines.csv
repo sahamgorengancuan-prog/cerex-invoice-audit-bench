@@ -1,0 +1,6 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,STAPLE-S,Staple box,15,12000,11
+3,PAPER-A4,A4 paper ream,7,52000,0
+4,MOUSE-W,Wireless mouse,3,185000,11
+5,NOTE-P,Sticky notes pack,37,29000,11
+6,PEN-GEL,Gel pen box,29,38000,11

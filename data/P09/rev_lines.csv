@@ -1,0 +1,7 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,TONER-12,Toner cartridge,16,780000,11
+2,STAPLE-S,Staple box,18,12000,11
+3,FOLDER-L,Document folder pack,20,27000,11
+4,PAPER-A4,A4 paper ream,1,54000,11
+5,MOUSE-W,Wireless mouse,30,185000,11
+6,CABLE-C3,USB-C cable 3m,5,119000,11

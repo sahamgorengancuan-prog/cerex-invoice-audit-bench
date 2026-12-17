@@ -1,0 +1,40 @@
+{
+ "pair": "P11",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "qty_change",
+   "line_no": 3
+  },
+  {
+   "type": "line_removed",
+   "line_no": 6
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "qty_change",
+   "line_no": 3,
+   "approved": false
+  },
+  {
+   "type": "tax_change",
+   "line_no": 2,
+   "approved": true
+  },
+  {
+   "type": "line_removed",
+   "line_no": 6,
+   "approved": false
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0,
+   "approved": false
+  }
+ ]
+}

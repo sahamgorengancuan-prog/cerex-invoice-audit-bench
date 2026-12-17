@@ -1,0 +1,258 @@
+{
+ "P01": [
+  [
+   "line_removed",
+   3
+  ],
+  [
+   "duplicate_line",
+   6
+  ]
+ ],
+ "P02": [
+  [
+   "line_removed",
+   2
+  ],
+  [
+   "price_change",
+   5
+  ]
+ ],
+ "P03": [],
+ "P04": [
+  [
+   "qty_change",
+   2
+  ],
+  [
+   "duplicate_line",
+   9
+  ]
+ ],
+ "P05": [
+  [
+   "tax_change",
+   5
+  ],
+  [
+   "duplicate_line",
+   8
+  ]
+ ],
+ "P06": [
+  [
+   "duplicate_line",
+   9
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P07": [
+  [
+   "tax_change",
+   4
+  ],
+  [
+   "duplicate_line",
+   8
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P08": [],
+ "P09": [
+  [
+   "price_change",
+   4
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P10": [
+  [
+   "line_removed",
+   3
+  ],
+  [
+   "duplicate_line",
+   6
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P11": [
+  [
+   "qty_change",
+   3
+  ],
+  [
+   "line_removed",
+   6
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P12": [],
+ "P13": [
+  [
+   "qty_change",
+   4
+  ],
+  [
+   "duplicate_line",
+   8
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P14": [],
+ "P15": [
+  [
+   "duplicate_line",
+   6
+  ]
+ ],
+ "P16": [],
+ "P17": [
+  [
+   "line_removed",
+   2
+  ],
+  [
+   "qty_change",
+   8
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P18": [
+  [
+   "duplicate_line",
+   8
+  ]
+ ],
+ "P19": [
+  [
+   "line_removed",
+   1
+  ],
+  [
+   "tax_change",
+   7
+  ]
+ ],
+ "P20": [
+  [
+   "tax_change",
+   1
+  ],
+  [
+   "qty_change",
+   3
+  ],
+  [
+   "line_removed",
+   6
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P21": [],
+ "P22": [],
+ "P23": [
+  [
+   "tax_change",
+   1
+  ],
+  [
+   "price_change",
+   4
+  ],
+  [
+   "line_removed",
+   5
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P24": [
+  [
+   "price_change",
+   5
+  ]
+ ],
+ "P25": [
+  [
+   "qty_change",
+   3
+  ],
+  [
+   "line_removed",
+   6
+  ]
+ ],
+ "P26": [
+  [
+   "price_change",
+   2
+  ],
+  [
+   "duplicate_line",
+   7
+  ]
+ ],
+ "P27": [],
+ "P28": [
+  [
+   "line_removed",
+   4
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P29": [
+  [
+   "tax_change",
+   2
+  ],
+  [
+   "qty_change",
+   3
+  ],
+  [
+   "duplicate_line",
+   7
+  ],
+  [
+   "total_mismatch",
+   0
+  ]
+ ],
+ "P30": [
+  [
+   "line_removed",
+   3
+  ]
+ ]
+}

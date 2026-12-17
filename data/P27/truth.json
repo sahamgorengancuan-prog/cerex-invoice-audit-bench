@@ -1,0 +1,12 @@
+{
+ "pair": "P27",
+ "kind": "approved_price",
+ "exceptions": [],
+ "all_changes": [
+  {
+   "type": "price_change",
+   "line_no": 2,
+   "approved": true
+  }
+ ]
+}

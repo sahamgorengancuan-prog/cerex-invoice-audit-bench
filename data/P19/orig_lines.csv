@@ -1,0 +1,8 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,MOUSE-W,Wireless mouse,12,185000,11
+2,PAPER-A4,A4 paper ream,40,52000,11
+3,CABLE-C3,USB-C cable 3m,27,119000,0
+4,STAPLE-S,Staple box,27,12000,11
+5,FOLDER-L,Document folder pack,12,27000,11
+6,NOTE-P,Sticky notes pack,2,21000,11
+7,PEN-GEL,Gel pen box,27,38000,11

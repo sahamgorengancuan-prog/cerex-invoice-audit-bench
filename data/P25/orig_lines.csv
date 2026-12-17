@@ -1,0 +1,7 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,STAPLE-S,Staple box,38,12000,11
+2,LABEL-80,Label roll,20,64000,11
+3,INK-BK,Black ink bottle,38,95000,11
+4,FOLDER-L,Document folder pack,8,27000,0
+5,NOTE-P,Sticky notes pack,34,21000,11
+6,PEN-GEL,Gel pen box,3,38000,11

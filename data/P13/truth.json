@@ -1,0 +1,35 @@
+{
+ "pair": "P13",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "qty_change",
+   "line_no": 4
+  },
+  {
+   "type": "duplicate_line",
+   "line_no": 8
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "qty_change",
+   "line_no": 4,
+   "approved": false
+  },
+  {
+   "type": "duplicate_line",
+   "line_no": 8,
+   "approved": false
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0,
+   "approved": false
+  }
+ ]
+}

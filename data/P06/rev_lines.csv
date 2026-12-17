@@ -1,0 +1,10 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,INK-BK,Black ink bottle,7,95000,11
+2,CABLE-C3,USB-C cable 3m,26,119000,11
+3,MOUSE-W,Wireless mouse,5,185000,11
+4,NOTE-P,Sticky notes pack,2,21000,11
+5,STAPLE-S,Staple box,1,12000,11
+6,LABEL-80,Label roll,9,64000,11
+7,PEN-GEL,Gel pen box,22,38000,0
+8,PAPER-A4,A4 paper ream,18,52000,0
+9,STAPLE-S,Staple box,1,12000,11

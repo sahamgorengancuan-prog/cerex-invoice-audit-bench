@@ -1,0 +1,44 @@
+{
+ "pair": "P20",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "tax_change",
+   "line_no": 1
+  },
+  {
+   "type": "qty_change",
+   "line_no": 3
+  },
+  {
+   "type": "line_removed",
+   "line_no": 6
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "tax_change",
+   "line_no": 1,
+   "approved": false
+  },
+  {
+   "type": "qty_change",
+   "line_no": 3,
+   "approved": false
+  },
+  {
+   "type": "line_removed",
+   "line_no": 6,
+   "approved": false
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0,
+   "approved": false
+  }
+ ]
+}

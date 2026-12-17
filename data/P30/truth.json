@@ -1,0 +1,17 @@
+{
+ "pair": "P30",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "line_removed",
+   "line_no": 3
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "line_removed",
+   "line_no": 3,
+   "approved": false
+  }
+ ]
+}

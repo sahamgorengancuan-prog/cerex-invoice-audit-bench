@@ -1,0 +1,12 @@
+{
+ "pair": "P21",
+ "kind": "defects",
+ "exceptions": [],
+ "all_changes": [
+  {
+   "type": "qty_change",
+   "line_no": 1,
+   "approved": true
+  }
+ ]
+}

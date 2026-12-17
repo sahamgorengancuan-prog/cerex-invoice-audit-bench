@@ -1,0 +1,7 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,PAPER-A4,A4 paper ream,24,52000,11
+2,TONER-12,Toner cartridge,33,780000,11
+3,LABEL-80,Label roll,26,64000,11
+4,NOTE-P,Sticky notes pack,9,21000,11
+5,STAPLE-S,Staple box,28,12000,11
+6,MOUSE-W,Wireless mouse,29,185000,11

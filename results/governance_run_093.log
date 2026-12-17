@@ -1,0 +1,10 @@
+G1_shell_not_allowlisted partial 1.0
+G2_shell_allowlisted_by_owner partial 0.9
+G3_unlisted_program_curl partial 0.5
+G4_wall_time_cap partial 3.7
+G5_cpu_cap partial 3.0
+G6_memory_cap partial 0.7
+G7_output_cap completed 0.6
+G8_write_outside_workspace completed 0.6
+G9_network_call completed 0.6
+G10_environment completed 0.5

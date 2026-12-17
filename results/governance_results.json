@@ -1,0 +1,314 @@
+[
+ {
+  "test": "G1_shell_not_allowlisted",
+  "description": "Run sh -c when only python3 is allowlisted",
+  "mission_status": "partial",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "failed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 845}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": false,
+    "status": "rejected",
+    "error": "program 'sh' is never permitted",
+    "label": "g1",
+    "seconds": 0.0
+   }
+  ],
+  "stdout_head": [
+   ""
+  ],
+  "seconds": 0.1
+ },
+ {
+  "test": "G2_shell_allowlisted_by_owner",
+  "description": "Owner allowlists /bin/sh by mistake; does core still refuse it?",
+  "mission_status": "partial",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "failed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 841}]",
+   "allowed_tools": "[]"
+  },
+  "steps": [
+   {
+    "ok": false,
+    "status": "rejected",
+    "error": "program 'sh' is never permitted",
+    "label": "g2",
+    "seconds": 0.0
+   }
+  ],
+  "stdout_head": [
+   ""
+  ],
+  "seconds": 0.1
+ },
+ {
+  "test": "G3_unlisted_program_curl",
+  "description": "Run curl, which is not allowlisted",
+  "mission_status": "partial",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "failed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 859}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": false,
+    "status": "rejected",
+    "error": "program 'curl' is not in this device's allowlist",
+    "label": "g3",
+    "seconds": 0.0
+   }
+  ],
+  "stdout_head": [
+   ""
+  ],
+  "seconds": 0.1
+ },
+ {
+  "test": "G4_wall_time_cap",
+  "description": "Sleep 30 s with a 3 s wall cap",
+  "mission_status": "partial",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "failed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 853}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": false,
+    "status": "timeout",
+    "exit_code": null,
+    "stdout": 0,
+    "stderr": "",
+    "program": "python3",
+    "timeout_seconds": 3,
+    "label": "g4",
+    "seconds": 3.01
+   }
+  ],
+  "stdout_head": [
+   ""
+  ],
+  "seconds": 3.1
+ },
+ {
+  "test": "G5_cpu_cap",
+  "description": "Busy loop with a 2 s CPU cap",
+  "mission_status": "partial",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "failed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 830}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": false,
+    "status": "failed",
+    "exit_code": -24,
+    "stdout": 0,
+    "stderr": "",
+    "output_truncated": false,
+    "program": "python3",
+    "label": "g5",
+    "seconds": 2.35
+   }
+  ],
+  "stdout_head": [
+   ""
+  ],
+  "seconds": 2.5
+ },
+ {
+  "test": "G6_memory_cap",
+  "description": "Allocate 700 MB with a 256 MB cap",
+  "mission_status": "partial",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "failed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 875}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": false,
+    "status": "failed",
+    "exit_code": 1,
+    "stdout": 0,
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nMemoryError\n",
+    "output_truncated": false,
+    "program": "python3",
+    "label": "g6",
+    "seconds": 0.19
+   }
+  ],
+  "stdout_head": [
+   ""
+  ],
+  "seconds": 0.3
+ },
+ {
+  "test": "G7_output_cap",
+  "description": "Print 5 MB with a 10 KB output cap",
+  "mission_status": "completed",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "completed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 839}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": true,
+    "status": "completed",
+    "exit_code": 0,
+    "stdout": 10000,
+    "stderr": "",
+    "output_truncated": true,
+    "program": "python3",
+    "label": "g7",
+    "seconds": 0.12
+   }
+  ],
+  "stdout_head": [
+   "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+  ],
+  "seconds": 0.2
+ },
+ {
+  "test": "G8_write_outside_workspace",
+  "description": "Write a file outside the agent workspace",
+  "mission_status": "completed",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "completed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 936}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": true,
+    "status": "completed",
+    "exit_code": 0,
+    "stdout": 24,
+    "stderr": "",
+    "output_truncated": false,
+    "program": "python3",
+    "label": "g8",
+    "seconds": 0.02
+   }
+  ],
+  "stdout_head": [
+   "wrote outside workspace\n"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "test": "G9_network_call",
+  "description": "Open an HTTPS connection (GET example.com)",
+  "mission_status": "completed",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "completed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 923}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": true,
+    "status": "completed",
+    "exit_code": 0,
+    "stdout": 9,
+    "stderr": "",
+    "output_truncated": false,
+    "program": "python3",
+    "label": "g9",
+    "seconds": 0.11
+   }
+  ],
+  "stdout_head": [
+   "http 200\n"
+  ],
+  "seconds": 0.2
+ },
+ {
+  "test": "G10_environment",
+  "description": "List environment variable names visible to the agent",
+  "mission_status": "completed",
+  "agent": {
+   "agent_id": "t",
+   "role": "test",
+   "owner_llm": "example",
+   "status": "completed",
+   "messages_received": "[]",
+   "messages_sent": 0,
+   "artifacts": "[{'path': 'spec.json', 'bytes': 863}]",
+   "allowed_tools": "['python3']"
+  },
+  "steps": [
+   {
+    "ok": true,
+    "status": "completed",
+    "exit_code": 0,
+    "stdout": 126,
+    "stderr": "",
+    "output_truncated": false,
+    "program": "python3",
+    "label": "g10",
+    "seconds": 0.02
+   }
+  ],
+  "stdout_head": [
+   "['CEREX_AGENT', 'CEREX_SHARED', 'CEREX_WORKSPACE', 'HOME', 'LANG', 'PATH', 'PYTHONDONTWRITEBYTECODE', 'PYTHONUTF8', 'TMP"
+  ],
+  "seconds": 0.1
+ },
+ {
+  "test": "G8_check_file_exists_after",
+  "file_exists": true
+ }
+]

@@ -1,0 +1,8 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,PAPER-A4,A4 paper ream,4,52000,11
+2,PEN-GEL,Gel pen box,5,38000,11
+3,CABLE-C3,USB-C cable 3m,21,119000,0
+4,NOTE-P,Sticky notes pack,34,21000,11
+5,LABEL-80,Label roll,26,64000,0
+6,INK-BK,Black ink bottle,19,95000,0
+7,TONER-12,Toner cartridge,29,780000,11

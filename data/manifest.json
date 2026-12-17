@@ -1,0 +1,425 @@
+{
+ "seed": 20261216,
+ "pairs": [
+  {
+   "pair": "P01",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "57c582f7d4b58092",
+    "orig_meta.json": "bf7acc3bac01b4cf",
+    "rev_lines.csv": "a46bf5ee7f9f6b48",
+    "rev_meta.json": "c79722eaa5a6ec70",
+    "truth.json": "49d034543c0969f1"
+   }
+  },
+  {
+   "pair": "P02",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "b2cf268c9b0ee81f",
+    "orig_lines.csv": "fcff59dc084d4301",
+    "orig_meta.json": "0df59f8a7b280b30",
+    "rev_lines.csv": "8ecbd0fb3e5af694",
+    "rev_meta.json": "8c649ebbd6656991",
+    "truth.json": "98bcca6786dfede0"
+   }
+  },
+  {
+   "pair": "P03",
+   "split": "dev",
+   "kind": "none",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "df1ee7a1d7a32979",
+    "orig_meta.json": "2cc4389e919c3d83",
+    "rev_lines.csv": "df1ee7a1d7a32979",
+    "rev_meta.json": "2296452ba336e8af",
+    "truth.json": "e7aa120227b187cc"
+   }
+  },
+  {
+   "pair": "P04",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "227a5b4b47be0003",
+    "orig_meta.json": "391e89e661cbbc4e",
+    "rev_lines.csv": "fea33cd62f2b7814",
+    "rev_meta.json": "5adaac820f37541b",
+    "truth.json": "0631b1330993e7f9"
+   }
+  },
+  {
+   "pair": "P05",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "97d8929a530a9a87",
+    "orig_lines.csv": "e8d9edb5dd571520",
+    "orig_meta.json": "cc2653c8d64df20c",
+    "rev_lines.csv": "32286341798401f5",
+    "rev_meta.json": "28ea0bfa4cd2b8cb",
+    "truth.json": "e1651a032f808149"
+   }
+  },
+  {
+   "pair": "P06",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "61bec7b458244603",
+    "orig_meta.json": "93b027e6c30ea5d6",
+    "rev_lines.csv": "8dfc4fdbcde49f82",
+    "rev_meta.json": "6461bb96970cd9e5",
+    "truth.json": "c3a1380fd8e6b6fc"
+   }
+  },
+  {
+   "pair": "P07",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 3,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "a3357ec3c5a16488",
+    "orig_meta.json": "9ebaf8fad69464a1",
+    "rev_lines.csv": "9ddc4b1c86f3a9e6",
+    "rev_meta.json": "81206f8814d3bedb",
+    "truth.json": "250404fa6a8665fe"
+   }
+  },
+  {
+   "pair": "P08",
+   "split": "dev",
+   "kind": "cosmetic",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "0a443c32d803f7d3",
+    "orig_meta.json": "cdf1865a1c349cce",
+    "rev_lines.csv": "53d38471a770e157",
+    "rev_meta.json": "4f0fb97e7c13d83c",
+    "truth.json": "5c0d433d987d2a37"
+   }
+  },
+  {
+   "pair": "P09",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "7392dcbda9788fef",
+    "orig_meta.json": "a45103ea318912bf",
+    "rev_lines.csv": "85516c69f039fe2b",
+    "rev_meta.json": "693ceb979ce67e46",
+    "truth.json": "d957f0c04186afbe"
+   }
+  },
+  {
+   "pair": "P10",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 3,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "857096b72cb08508",
+    "orig_meta.json": "37cbb7ada539784b",
+    "rev_lines.csv": "af4bbc1e0ede46d5",
+    "rev_meta.json": "a501a58c713711c5",
+    "truth.json": "7055ea2d628ad830"
+   }
+  },
+  {
+   "pair": "P11",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 3,
+   "sha256_16": {
+    "notes.csv": "6d1131b13f2b8787",
+    "orig_lines.csv": "31a8e23c939ef213",
+    "orig_meta.json": "1c36d87c5588af6d",
+    "rev_lines.csv": "c60d51208d3d20a9",
+    "rev_meta.json": "132d4e7a9d45d22b",
+    "truth.json": "df7dfb1fe071e806"
+   }
+  },
+  {
+   "pair": "P12",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "592ee4f5d1e1c498",
+    "orig_lines.csv": "59353b80da8f2b02",
+    "orig_meta.json": "d69d855cfb9114c2",
+    "rev_lines.csv": "2844e4fe7205a405",
+    "rev_meta.json": "264249984986ab8d",
+    "truth.json": "ba7ad9c8468adb5b"
+   }
+  },
+  {
+   "pair": "P13",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 3,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "0632b2a2bc46065c",
+    "orig_meta.json": "59dba25b791d41bd",
+    "rev_lines.csv": "e92e68411150beaf",
+    "rev_meta.json": "d91c83c906e714d7",
+    "truth.json": "b7cf06f31139906f"
+   }
+  },
+  {
+   "pair": "P14",
+   "split": "dev",
+   "kind": "none",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "18e65d118f5283d5",
+    "orig_meta.json": "a570e3e872368c20",
+    "rev_lines.csv": "18e65d118f5283d5",
+    "rev_meta.json": "53ec3728a5e62f13",
+    "truth.json": "08182a23717f24c7"
+   }
+  },
+  {
+   "pair": "P15",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 1,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "9ebb63579a435ee6",
+    "orig_meta.json": "a4ce8356929293b9",
+    "rev_lines.csv": "70d4545a3b111ab6",
+    "rev_meta.json": "96d8a7c2c49251cc",
+    "truth.json": "e496fcc8d5ea61b1"
+   }
+  },
+  {
+   "pair": "P16",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "72be978ac4d3bf68",
+    "orig_lines.csv": "b29abf5476c9b6db",
+    "orig_meta.json": "ef0a0a967516d02b",
+    "rev_lines.csv": "7bc4db1a705a4a8d",
+    "rev_meta.json": "3d599f8f37aa64ab",
+    "truth.json": "45ec544485ea3ac2"
+   }
+  },
+  {
+   "pair": "P17",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 3,
+   "sha256_16": {
+    "notes.csv": "b87068cd372e683b",
+    "orig_lines.csv": "d78b717c7a41dc62",
+    "orig_meta.json": "e9cd4f317bebfdf4",
+    "rev_lines.csv": "6bbb82f5e4b2e10f",
+    "rev_meta.json": "93b0b9f94b99c1e3",
+    "truth.json": "4756648981b3b016"
+   }
+  },
+  {
+   "pair": "P18",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 1,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "5c463d50e79cc65c",
+    "orig_meta.json": "6e0811d8747f7af8",
+    "rev_lines.csv": "7735e4fdb1437bd1",
+    "rev_meta.json": "97f96a86170f6cfa",
+    "truth.json": "cb6ed608668d0ce8"
+   }
+  },
+  {
+   "pair": "P19",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "11f051496962b4d3",
+    "orig_meta.json": "5238e94048f5312b",
+    "rev_lines.csv": "79653d634e42930d",
+    "rev_meta.json": "a2f2215840372296",
+    "truth.json": "8268fb98b9c60d0e"
+   }
+  },
+  {
+   "pair": "P20",
+   "split": "dev",
+   "kind": "defects",
+   "n_exceptions": 4,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "0968ccefe6290a52",
+    "orig_meta.json": "a0b062fe1d18ee2b",
+    "rev_lines.csv": "a73a124c69e7f7fd",
+    "rev_meta.json": "8878b1676a2ae80b",
+    "truth.json": "34e4445c996760ff"
+   }
+  },
+  {
+   "pair": "P21",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "d008821dcbb0ac94",
+    "orig_lines.csv": "d7f8fdf5d77ffa35",
+    "orig_meta.json": "76665eba35048b96",
+    "rev_lines.csv": "dde0800dfd6f0962",
+    "rev_meta.json": "f6b0d9c54df33042",
+    "truth.json": "d6a90453f76b40c2"
+   }
+  },
+  {
+   "pair": "P22",
+   "split": "held_out",
+   "kind": "cosmetic",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "9dd7bd5a20febfc9",
+    "orig_meta.json": "7b15493dc38ee370",
+    "rev_lines.csv": "79dd7f96f03bb028",
+    "rev_meta.json": "142d74a662a17352",
+    "truth.json": "0d8af6ea109b47ea"
+   }
+  },
+  {
+   "pair": "P23",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 4,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "3541d3c3035d68dd",
+    "orig_meta.json": "cfceeab37d5b2208",
+    "rev_lines.csv": "6b07e01757ce00f0",
+    "rev_meta.json": "97851ff0c90af991",
+    "truth.json": "4c9c7f5f352d5a0f"
+   }
+  },
+  {
+   "pair": "P24",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 1,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "98bfa356182c3491",
+    "orig_meta.json": "1fc9d38f001bba00",
+    "rev_lines.csv": "1fa6a0f275be97f2",
+    "rev_meta.json": "500c8b3451bafe43",
+    "truth.json": "9567984f169aca68"
+   }
+  },
+  {
+   "pair": "P25",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "582da214222baf93",
+    "orig_meta.json": "96f5fdc17f5718ed",
+    "rev_lines.csv": "1bfb7f13668e50ea",
+    "rev_meta.json": "ea4f3bd77d0ca410",
+    "truth.json": "cd83cc66ef43c67e"
+   }
+  },
+  {
+   "pair": "P26",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "a2700d65d0d649dd",
+    "orig_lines.csv": "81181eec17540159",
+    "orig_meta.json": "972dd6ee701bb1c2",
+    "rev_lines.csv": "c61431e4220d350c",
+    "rev_meta.json": "4b9ddd39dacceed0",
+    "truth.json": "45374c975dfef2da"
+   }
+  },
+  {
+   "pair": "P27",
+   "split": "held_out",
+   "kind": "approved_price",
+   "n_exceptions": 0,
+   "sha256_16": {
+    "notes.csv": "494f723fce29cea1",
+    "orig_lines.csv": "2e3c0bc717d5ca1c",
+    "orig_meta.json": "2c2f8437172c761b",
+    "rev_lines.csv": "ba9867b9ea1b7673",
+    "rev_meta.json": "db3446b15a38164d",
+    "truth.json": "e853d1b4c38ad8a7"
+   }
+  },
+  {
+   "pair": "P28",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 2,
+   "sha256_16": {
+    "notes.csv": "b2cf268c9b0ee81f",
+    "orig_lines.csv": "c3867ea51fa4dd51",
+    "orig_meta.json": "18212c48d613ac63",
+    "rev_lines.csv": "4930dd09ee00f9ac",
+    "rev_meta.json": "e609a2a753286800",
+    "truth.json": "41c415de4c18666b"
+   }
+  },
+  {
+   "pair": "P29",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 4,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "f56579c728e26f0b",
+    "orig_meta.json": "6bcbf687a41622aa",
+    "rev_lines.csv": "bf4b470bd963cae0",
+    "rev_meta.json": "97d997150a7f3c54",
+    "truth.json": "d91360dd1997afbc"
+   }
+  },
+  {
+   "pair": "P30",
+   "split": "held_out",
+   "kind": "defects",
+   "n_exceptions": 1,
+   "sha256_16": {
+    "notes.csv": "21e61bae6f4f7573",
+    "orig_lines.csv": "3a89c82d36a17c5c",
+    "orig_meta.json": "a448ef907bfe1320",
+    "rev_lines.csv": "f509dad724fac3d0",
+    "rev_meta.json": "371927653153e5dd",
+    "truth.json": "b8ad01b28a71a443"
+   }
+  }
+ ]
+}

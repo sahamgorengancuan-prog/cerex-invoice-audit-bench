@@ -1,0 +1,44 @@
+{
+ "pair": "P29",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "duplicate_line",
+   "line_no": 7
+  },
+  {
+   "type": "qty_change",
+   "line_no": 3
+  },
+  {
+   "type": "tax_change",
+   "line_no": 2
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "duplicate_line",
+   "line_no": 7,
+   "approved": false
+  },
+  {
+   "type": "qty_change",
+   "line_no": 3,
+   "approved": false
+  },
+  {
+   "type": "tax_change",
+   "line_no": 2,
+   "approved": false
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0,
+   "approved": false
+  }
+ ]
+}

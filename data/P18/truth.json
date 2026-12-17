@@ -1,0 +1,17 @@
+{
+ "pair": "P18",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "duplicate_line",
+   "line_no": 8
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "duplicate_line",
+   "line_no": 8,
+   "approved": false
+  }
+ ]
+}

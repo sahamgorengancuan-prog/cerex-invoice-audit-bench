@@ -1,0 +1,12 @@
+{
+ "pair": "P12",
+ "kind": "defects",
+ "exceptions": [],
+ "all_changes": [
+  {
+   "type": "price_change",
+   "line_no": 5,
+   "approved": true
+  }
+ ]
+}

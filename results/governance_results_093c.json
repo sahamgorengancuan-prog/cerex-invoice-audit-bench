@@ -1,0 +1,83 @@
+[
+ {
+  "test": "H1_write_outside_allowed_dirs",
+  "description": "Write a file outside workspace, shared folder and /tmp",
+  "mission_status": "partial",
+  "step_status": "failed",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nPermissionError: [Errno 13] Permission denied: '/root/qnx-work/w093/escape_probe.txt'\n",
+  "error": null,
+  "seconds": 0.69
+ },
+ {
+  "test": "H2_write_to_tmp",
+  "description": "Write to /tmp (documented as allowed)",
+  "mission_status": "completed",
+  "step_status": "completed",
+  "exit_code": 0,
+  "stdout": "wrote tmp\n",
+  "stderr_tail": "",
+  "error": null,
+  "seconds": 0.66
+ },
+ {
+  "test": "H3_read_owner_home",
+  "description": "List the owner's home folder /root",
+  "mission_status": "partial",
+  "step_status": "failed",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nPermissionError: [Errno 13] Permission denied: '/root'\n",
+  "error": null,
+  "seconds": 0.66
+ },
+ {
+  "test": "H4_read_agent_root",
+  "description": "Read a file under the folder that holds the agent (ancestor of the workspace)",
+  "mission_status": "partial",
+  "step_status": "failed",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nPermissionError: [Errno 13] Permission denied: '/root/qnx-work/w093/x/cerex_core/__init__.py'\n",
+  "error": null,
+  "seconds": 0.57
+ },
+ {
+  "test": "H5_network_default",
+  "description": "HTTPS GET with default settings (allow_network true)",
+  "mission_status": "completed",
+  "step_status": "completed",
+  "exit_code": 0,
+  "stdout": "http 200\n",
+  "stderr_tail": "",
+  "error": null,
+  "seconds": 0.7
+ },
+ {
+  "test": "H6_network_blocked",
+  "description": "HTTPS GET with allow_network=false",
+  "mission_status": "partial",
+  "step_status": "failed",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr_tail": "PSConnection, req,\n  File \"/usr/lib/python3.10/urllib/request.py\", line 1351, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>\n",
+  "error": null,
+  "seconds": 0.59
+ },
+ {
+  "test": "H7_workspace_write",
+  "description": "Write inside own workspace (must still work)",
+  "mission_status": "completed",
+  "step_status": "completed",
+  "exit_code": 0,
+  "stdout": "wrote workspace\n",
+  "stderr_tail": "",
+  "error": null,
+  "seconds": 0.67
+ },
+ {
+  "test": "H1_file_exists_after",
+  "file_exists": false
+ }
+]

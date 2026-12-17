@@ -1,0 +1,26 @@
+{
+ "pair": "P19",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "line_removed",
+   "line_no": 1
+  },
+  {
+   "type": "tax_change",
+   "line_no": 7
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "line_removed",
+   "line_no": 1,
+   "approved": false
+  },
+  {
+   "type": "tax_change",
+   "line_no": 7,
+   "approved": false
+  }
+ ]
+}

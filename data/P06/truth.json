@@ -1,0 +1,26 @@
+{
+ "pair": "P06",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "duplicate_line",
+   "line_no": 9
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "duplicate_line",
+   "line_no": 9,
+   "approved": false
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0,
+   "approved": false
+  }
+ ]
+}

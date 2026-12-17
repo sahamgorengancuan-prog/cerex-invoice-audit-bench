@@ -1,0 +1,17 @@
+{
+ "pair": "P24",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "price_change",
+   "line_no": 5
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "price_change",
+   "line_no": 5,
+   "approved": false
+  }
+ ]
+}

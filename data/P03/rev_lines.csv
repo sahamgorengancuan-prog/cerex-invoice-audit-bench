@@ -1,0 +1,7 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,STAPLE-S,Staple box,15,12000,11
+2,PAPER-A4,A4 paper ream,29,52000,11
+3,TONER-12,Toner cartridge,24,780000,11
+4,PEN-GEL,Gel pen box,40,38000,0
+5,MOUSE-W,Wireless mouse,18,185000,11
+6,LABEL-80,Label roll,34,64000,11

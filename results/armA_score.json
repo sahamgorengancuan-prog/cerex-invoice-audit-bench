@@ -1,0 +1,26 @@
+{
+ "dev": {
+  "tp": 35,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "pairs_with_error": []
+ },
+ "held_out": {
+  "tp": 16,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "pairs_with_error": []
+ },
+ "all": {
+  "tp": 51,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "pairs_with_error": []
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "pair": "P05",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "duplicate_line",
+   "line_no": 8
+  },
+  {
+   "type": "tax_change",
+   "line_no": 5
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "duplicate_line",
+   "line_no": 8,
+   "approved": false
+  },
+  {
+   "type": "qty_change",
+   "line_no": 3,
+   "approved": true
+  },
+  {
+   "type": "tax_change",
+   "line_no": 5,
+   "approved": false
+  }
+ ]
+}

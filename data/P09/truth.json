@@ -1,0 +1,26 @@
+{
+ "pair": "P09",
+ "kind": "defects",
+ "exceptions": [
+  {
+   "type": "price_change",
+   "line_no": 4
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0
+  }
+ ],
+ "all_changes": [
+  {
+   "type": "price_change",
+   "line_no": 4,
+   "approved": false
+  },
+  {
+   "type": "total_mismatch",
+   "line_no": 0,
+   "approved": false
+  }
+ ]
+}

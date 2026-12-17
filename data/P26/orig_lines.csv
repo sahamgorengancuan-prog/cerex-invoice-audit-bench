@@ -1,0 +1,7 @@
+line_no,sku,desc,qty,unit_price,tax_pct
+1,PAPER-A4,A4 paper ream,13,52000,0
+2,NOTE-P,Sticky notes pack,34,21000,0
+3,FOLDER-L,Document folder pack,18,27000,11
+4,PEN-GEL,Gel pen box,35,38000,11
+5,CABLE-C3,USB-C cable 3m,7,119000,11
+6,INK-BK,Black ink bottle,27,95000,11

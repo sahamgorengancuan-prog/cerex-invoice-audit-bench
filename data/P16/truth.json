@@ -1,0 +1,17 @@
+{
+ "pair": "P16",
+ "kind": "defects",
+ "exceptions": [],
+ "all_changes": [
+  {
+   "type": "price_change",
+   "line_no": 3,
+   "approved": true
+  },
+  {
+   "type": "qty_change",
+   "line_no": 1,
+   "approved": true
+  }
+ ]
+}
